@@ -1,0 +1,346 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; /* Elegant, modern font */
+}
+
+/* Body Styling */
+body {
+    background-color: #f4f6f9; /* Light gray background */
+    color: #333; /* Dark text for readability */
+    line-height: 1.6;
+}
+
+/* Links Styling */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Container for responsive width */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header Styling */
+.header {
+    background: #2c3e50; /* Darker background for header */
+    color: #fff; /* White text for contrast */
+    padding: 20px 0;
+    border-radius: 8px 8px 0 0; /* Rounded top corners */
+}
+
+/* Header content positioning */
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo Styling */
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ecf0f1; /* Lighter text color */
+    letter-spacing: 1px;
+}
+
+/* Navigation Styling */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+/* Navigation link styling */
+.nav-links a {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect for nav links */
+.nav-links a:hover {
+    color: #3498db; /* Bright blue for hover */
+    transform: translateY(-3px); /* Slight hover effect */
+}
+
+/* Admin link styling */
+.admin-link {
+    background: #3498db;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect for admin link */
+.admin-link:hover {
+    background: #2980b9;
+}
+
+/* Hero Section Styling */
+.hero {
+    background: linear-gradient(135deg, #3498db, #8e44ad); /* Gradient background */
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;
+    border-radius: 0 0 30px 30px; /* Rounded bottom corners for hero */
+}
+
+/* Hero Heading */
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+/* Hero Text */
+.hero p {
+    font-size: 18px;
+    opacity: 0.85;
+}
+
+/* Section Styling */
+.section {
+    padding: 80px 0;
+}
+
+/* Light Background for certain sections */
+.light-bg {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Soft shadow effect */
+}
+
+/* Dark Background for certain sections */
+.dark-bg {
+    background: #2c3e50;
+    color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Soft shadow effect */
+}
+
+/* Section Title Styling */
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+/* Dark section title styling */
+.dark-bg .section-title {
+    color: #fff;
+}
+
+/* Card Grid Layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid */
+    gap: 30px;
+}
+
+/* Card Styling */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1); /* Soft shadow effect */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for cards */
+.card:hover {
+    transform: translateY(-8px); /* Lift effect on hover */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Image Styling */
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+/* Image hover effect */
+.card:hover img {
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+/* Card Content Styling */
+.card-content {
+    padding: 25px;
+    text-align: center;
+}
+
+/* Card Title */
+.card-content h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* Card Text */
+.card-content p {
+    font-size: 16px;
+    color: #7f8c8d;
+    line-height: 1.5;
+}
+
+/* "Read More" Button */
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    background: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+/* Hover effect for Read More button */
+.read-more:hover {
+    background: #2980b9;
+}
+
+/* Client Card Styling */
+.client-card .card-content {
+    text-align: center;
+}
+
+.client-name {
+    margin-top: 12px;
+    font-weight: 700;
+}
+
+.client-designation {
+    font-size: 14px;
+    color: #95a5a6;
+}
+
+/* Contact Form Styling */
+.contact-form {
+    max-width: 700px;
+    margin: auto;
+    display: grid;
+    gap: 20px;
+}
+
+/* Contact Form Input Fields */
+.contact-form input {
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background: #f8f9fa;
+}
+
+/* Contact Form Submit Button */
+.contact-form button {
+    padding: 15px;
+    border: none;
+    background: #3498db;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Hover effect for button */
+.contact-form button:hover {
+    background: #2980b9;
+}
+
+/* Newsletter Section Styling */
+.newsletter {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Newsletter Heading */
+.newsletter h2 {
+    margin-bottom: 15px;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+/* Newsletter Text */
+.newsletter p {
+    margin-bottom: 25px;
+    opacity: 0.8;
+    font-size: 18px;
+}
+
+/* Newsletter Form */
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Newsletter Input Fields */
+.newsletter-form input {
+    padding: 15px;
+    width: 300px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background: #f8f9fa;
+}
+
+/* Newsletter Button */
+.newsletter-form button {
+    padding: 15px 25px;
+    border: none;
+    background: #3498db;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Hover effect for Newsletter button */
+.newsletter-form button:hover {
+    background: #2980b9;
+}
+
+/* Footer Styling */
+.footer {
+    background: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 16px;
+    border-radius: 0 0 8px 8px; /* Rounded bottom corners */
+}
+
+/* Responsive Design for smaller screens */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr 1fr; /* Two columns on small screens */
+    }
+}
